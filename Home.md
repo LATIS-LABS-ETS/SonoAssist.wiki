@@ -1,5 +1,5 @@
 Welcome to the SonoAsist wiki!
 
-## Detailing the configuration
-* [configuration parameters](https://github.com/OneWizzardBoi/)
+## Detailing the recorder configuration
+* [recorder configuration parameters](https://github.com/OneWizzardBoi/SonoAsist/wiki/Recorder-configuration)
 
