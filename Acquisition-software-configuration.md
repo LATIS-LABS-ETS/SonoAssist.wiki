@@ -1,5 +1,3 @@
-## SonoAssist recorder configuration
-
 This section details every entry in the SonoAssist acquisition tool configuration file.
 
 **Note that for all Redis related configurations, the [redis executable](https://github.com/dmajkic/redis/downloads) must be running if data is to be streamed to Redis**
