@@ -1,0 +1,1 @@
+This section details every entry in the SonoAssist acquisition tool configuration file.
