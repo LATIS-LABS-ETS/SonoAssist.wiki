@@ -12,4 +12,4 @@ This section details every entry in the (.json) configuration file for the proce
 |saliency_point_max_reach|**(Integer)** In the saliency map, each gaze point is represented by a 2D gaussian distribution. The standard deviation of the gaussian is associated with the size of 1 degree of visual angle. This parameter **(saliency_point_max_reach)** defines an area limit for the spread of the 2D gaussian distribution. Each gaussian distribution will be represented in a (saliency_point_max_reach x saliency_point_max_reach) px area. The saliency map pixels outside of this area remain unchanged by the gaussian.|
 |saliency_map_min_points| **(Integer)** The minimum amount of gaze points required to form a saliency map.|
 |gaze_x_offset| **(Integer)** Offset value (in pixels) for gaze data on the x axis. Note that this value can be negative (towards the left) or positive (towards the right).|
-|gaze_y_offset| **(Integer)** Offset valu
+|gaze_y_offset| **(Integer)** Offset value (in pixels) for gaze data on the x axis. Note that this value can be negative (towards the bottom) or positive (towards the top).|
