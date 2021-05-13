@@ -1,5 +1,5 @@
-Welcome to the SonoAsist wiki!
+# Welcome to the SonoAsist wiki!
 
-## Detailing the recorder configuration
+## Detailing the Acquisition software's configuration
 * [recorder configuration parameters](https://github.com/OneWizzardBoi/SonoAsist/wiki/Recorder-configuration)
 
