@@ -1,6 +1,6 @@
 This section details every entry in the acquisition tool's (.xml) configuration file.
 
-**Note that for all Redis related configurations, the [redis executable](https://github.com/dmajkic/redis/downloads) must be running if data is to be streamed to Redis**
+**Note that for all Redis related configurations, the [redis executable](https://github.com/dmajkic/redis/downloads) must be running if data is to be streamed to Redis**. Starting from release 1.1 (inclusively) the acquisition tool comes with the proper Redis executable (x64) which it launches automatically when needed.
 
 **Note that for the acquisition tool to be able to connect to the Clarius probe, the PC must be connected to the probe's wifi.**
 
