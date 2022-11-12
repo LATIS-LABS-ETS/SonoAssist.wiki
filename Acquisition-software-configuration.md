@@ -25,6 +25,6 @@ This section details every entry in the acquisition tool's (.xml) configuration 
 |us_image_main_display_height|**(Interger)** Defines the height of the ultrasound image display (Clarius probe).|
 |redis_server_path|**(String)** Defines the path to the redis server executable to be launched automatically when either (eye_tracker_to_redis, ext_imu_to_redis or us_probe_to_redis) are set to "true". |
 |us_probe_ip_address|**(String)** Defines the IP address of the Clarius ultrasound probe to connect to.|
-|gyroscope_ble_address|**(String)** Defines the Bluetooth address of the gyroscope device (MetaWear C) to connect to.|
+|ext_imu_ble_address|**(String)** Defines the Bluetooth address of the gyroscope device (MetaWear C) to connect to.|
 |eye_tracker_target_path|**(String)** Defines the path to the image used as the eye tracker targets (for accuracy measurements).|
 |eye_tracker_crosshairs_path|**(String)** Defines the path to the image used as the eye tracker crosshairs in the preview display.|
