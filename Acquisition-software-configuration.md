@@ -4,7 +4,7 @@ This section details every entry in the acquisition tool's (.xml) configuration 
 
 **Note that for the acquisition tool to be able to connect to the Clarius probe, the PC must be connected to the probe's wifi. Furthermore, all inbound UDP ports must be enabled on the machine.**
 
-#### Parameter descriptions
+#### Acquisition parameter descriptions
 
 |Entry Name|Description|
 |:--- |:---|
@@ -28,3 +28,21 @@ This section details every entry in the acquisition tool's (.xml) configuration 
 |ext_imu_ble_address|**(String)** Defines the Bluetooth address of the gyroscope device (MetaWear C) to connect to.|
 |eye_tracker_target_path|**(String)** Defines the path to the image used as the eye tracker targets (for accuracy measurements).|
 |eye_tracker_crosshairs_path|**(String)** Defines the path to the image used as the eye tracker crosshairs in the preview display.|
+
+#### CUGNet parameter descriptions
+
+|Entry Name|Description|
+|:--- |:---|
+|cugn_active|**("true" or "false")** When set to **true**, images acquired from the screen recorder will be passed to the CUGNet evaluation pipeline. This means the CUGNet's evaluation depends on the screen recorder (the screen recorder needs to be active during the acquisition). We also recommended enabling the "passthrough" acquisition mode for better performance.|
+|cugn_to_redis|**("true" or "false")** When set to **true**, the CUGNet model will export predictions to Redis (if it is active).|
+|cugn_redis_entry|**(String)** Defines the key for the Redis list containing the CUGNet predictions.|
+|cugn_model_path|**(String)** Path to the traced PyTorch model file (.pt) for the CUGNet.|
+|cugn_n_gru_cells|**(Integer)** The number of GRU cells in the CUGNet's recursive module.|
+|cugn_n_gru_neurons|**(Integer)** The number of hidden state neurons in the CUGNet's GRU cells.|
+|cugn_sequence_lenght|**(Integer)** The length of the US frame sequences to be fed to the CUGNet.|
+|cugn_sample_frequency|**(Integer)** The frequency at which US images need to be fed to the CUGNet. Take into consideration that the max sampling frequency of the screen recorder is around 18 Hz (tested on an Intel core I7 equipped laptop).|
+|cugn_pixel_mean|**(Integer)** The mean pixel intensity value of the grayscale images used to train the CUGNet. This parameter is used in the input image normalization step.|
+|cugn_pixel_std_div|**(Integer)** The std-div pixel intensity value of the grayscale images used to train the CUGNet. This parameter is used in the input image normalization step.|
+|cugn_us_template|**(String)** Path to the grayscale image used for shape matching in the automatic US image detection process. The image contains a US image silhouette.|
+|cugn_input_h|**(Integer)** The height dimension for the CUGNet input images. The auto-detected and cropped US images from the screen recorder feed will be resized to this dimension (the same applies for the width dimension).|
+|cugn_input_w|**(Integer)** The width dimension for the CUGNet input images.|
